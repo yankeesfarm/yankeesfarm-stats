@@ -1,7 +1,7 @@
 {
   "org": "NYY",
   "season": 2026,
-  "updated_at": "2026-12-28T19:50:37.677324+00:00",
+  "updated_at": "2026-12-29T16:59:14.402198+00:00",
   "teams": {
     "DSL Bombers": {
       "batting": [
@@ -2583,40 +2583,6 @@
         },
         {
           "Rk": 15.0,
-          "Name": "John Rosillo",
-          "Age": 18.0,
-          "W": 0,
-          "L": 0,
-          "W-L%": null,
-          "ERA": null,
-          "G": 0,
-          "GS": 0,
-          "GF": 0,
-          "CG": 0,
-          "SHO": 0,
-          "SV": 0,
-          "IP": 0.0,
-          "H": 0,
-          "R": 0,
-          "ER": 0,
-          "HR": 0,
-          "BB": 0,
-          "IBB": 0,
-          "SO": 0,
-          "HBP": 0,
-          "BK": 0,
-          "WP": 0,
-          "BF": 0,
-          "WHIP": null,
-          "H9": null,
-          "HR9": null,
-          "BB9": null,
-          "SO9": null,
-          "SO/W": null,
-          "Notes": null
-        },
-        {
-          "Rk": 16.0,
           "Name": "Angel Salazar",
           "Age": 19.0,
           "W": 2,
@@ -2650,7 +2616,7 @@
           "Notes": null
         },
         {
-          "Rk": 17.0,
+          "Rk": 16.0,
           "Name": "Dalvin Taveras",
           "Age": 18.0,
           "W": 2,
@@ -2684,7 +2650,7 @@
           "Notes": null
         },
         {
-          "Rk": 18.0,
+          "Rk": 17.0,
           "Name": "Emanuel Vargas",
           "Age": 20.0,
           "W": 0,
@@ -2718,7 +2684,7 @@
           "Notes": null
         },
         {
-          "Rk": 19.0,
+          "Rk": 18.0,
           "Name": "Jose Vargas",
           "Age": 18.0,
           "W": 2,
@@ -2752,7 +2718,7 @@
           "Notes": null
         },
         {
-          "Rk": 20.0,
+          "Rk": 19.0,
           "Name": "Varis Villarreal",
           "Age": 20.0,
           "W": 1,
@@ -2786,7 +2752,7 @@
           "Notes": null
         },
         {
-          "Rk": 21.0,
+          "Rk": 20.0,
           "Name": "Cesar Vivanco",
           "Age": 17.0,
           "W": 0,
@@ -2821,7 +2787,7 @@
         },
         {
           "Rk": null,
-          "Name": "21 Players",
+          "Name": "20 Players",
           "Age": 18.6,
           "W": 33,
           "L": 21,
@@ -3207,7 +3173,7 @@
         },
         {
           "Rk": 13.0,
-          "Name": "George Lombard Jr.",
+          "Name": "George Lombard",
           "Age": 21.0,
           "G": 2,
           "PA": 6,
@@ -9643,7 +9609,7 @@
         },
         {
           "Rk": 17.0,
-          "Name": "George Lombard Jr.",
+          "Name": "George Lombard",
           "Age": 21.0,
           "G": 20,
           "PA": 90,
@@ -12136,7 +12102,7 @@
         },
         {
           "Rk": 20.0,
-          "Name": "George Lombard Jr.",
+          "Name": "George Lombard",
           "Age": 21.0,
           "G": 56,
           "PA": 262,
@@ -12223,7 +12189,7 @@
         },
         {
           "Rk": 23.0,
-          "Name": "Ernesto Martinez Jr.*",
+          "Name": "Ernesto Martinez*",
           "Age": 27.0,
           "G": 113,
           "PA": 447,
@@ -12986,7 +12952,7 @@
         },
         {
           "Rk": 14.0,
-          "Name": "Yerry de los Santos",
+          "Name": "Yerry De los Santos",
           "Age": 28.0,
           "W": 3,
           "L": 3,
@@ -13666,7 +13632,7 @@
         },
         {
           "Rk": 34.0,
-          "Name": "Elmer Rodr\u00edguez",
+          "Name": "Elmer Rodriguez",
           "Age": 22.0,
           "W": 8,
           "L": 4,
