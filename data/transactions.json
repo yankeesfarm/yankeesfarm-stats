@@ -1,7 +1,7 @@
 {
   "org": "NYY",
   "season": 2026,
-  "updated_at": "2026-12-30T17:01:18.590007+00:00",
+  "updated_at": "2026-12-31T17:14:18.911849+00:00",
   "teams": {
     "DSL Bombers": [
       {
@@ -41,21 +41,7 @@
       },
       {
         "date": "2026-11-03",
-        "player": "Ronald Tejada",
-        "type": "Released",
-        "fromTeam": "",
-        "toTeam": "DSL NYY Bombers"
-      },
-      {
-        "date": "2026-11-03",
-        "player": "Josue Silvestre",
-        "type": "Released",
-        "fromTeam": "",
-        "toTeam": "DSL NYY Bombers"
-      },
-      {
-        "date": "2026-11-03",
-        "player": "Eliezer Adames",
+        "player": "Kevin Centeno",
         "type": "Released",
         "fromTeam": "",
         "toTeam": "DSL NYY Bombers"
@@ -76,15 +62,22 @@
       },
       {
         "date": "2026-11-03",
-        "player": "Kevin Centeno",
+        "player": "Eliezer Adames",
         "type": "Released",
         "fromTeam": "",
         "toTeam": "DSL NYY Bombers"
       },
       {
-        "date": "2026-11-02",
-        "player": "Hector Cancio",
-        "type": "Status Change",
+        "date": "2026-11-03",
+        "player": "Josue Silvestre",
+        "type": "Released",
+        "fromTeam": "",
+        "toTeam": "DSL NYY Bombers"
+      },
+      {
+        "date": "2026-11-03",
+        "player": "Ronald Tejada",
+        "type": "Released",
         "fromTeam": "",
         "toTeam": "DSL NYY Bombers"
       },
@@ -98,6 +91,13 @@
       {
         "date": "2026-11-02",
         "player": "Alexis Gonzalez",
+        "type": "Status Change",
+        "fromTeam": "",
+        "toTeam": "DSL NYY Bombers"
+      },
+      {
+        "date": "2026-11-02",
+        "player": "Hector Cancio",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "DSL NYY Bombers"
@@ -153,7 +153,7 @@
       },
       {
         "date": "2026-07-28",
-        "player": "Stalen Ramirez",
+        "player": "Alfiery Matos",
         "type": "Assigned",
         "fromTeam": "DSL NYY Bombers",
         "toTeam": "DSL NYY Yankees"
@@ -167,7 +167,7 @@
       },
       {
         "date": "2026-07-28",
-        "player": "Alfiery Matos",
+        "player": "Stalen Ramirez",
         "type": "Assigned",
         "fromTeam": "DSL NYY Bombers",
         "toTeam": "DSL NYY Yankees"
@@ -293,13 +293,6 @@
       },
       {
         "date": "2026-05-29",
-        "player": "Poly Ojeda",
-        "type": "Assigned",
-        "fromTeam": "",
-        "toTeam": "DSL NYY Bombers"
-      },
-      {
-        "date": "2026-05-29",
         "player": "Germayhoni Beltre",
         "type": "Assigned",
         "fromTeam": "",
@@ -314,6 +307,13 @@
       },
       {
         "date": "2026-05-29",
+        "player": "Sebastian Pinto",
+        "type": "Assigned",
+        "fromTeam": "",
+        "toTeam": "DSL NYY Bombers"
+      },
+      {
+        "date": "2026-05-29",
         "player": "John Rosillo",
         "type": "Assigned",
         "fromTeam": "",
@@ -321,7 +321,7 @@
       },
       {
         "date": "2026-05-29",
-        "player": "Sebastian Pinto",
+        "player": "Poly Ojeda",
         "type": "Assigned",
         "fromTeam": "",
         "toTeam": "DSL NYY Bombers"
@@ -356,27 +356,6 @@
       },
       {
         "date": "2026-05-27",
-        "player": "Carlos Bello",
-        "type": "Assigned",
-        "fromTeam": "DSL NYY Yankees",
-        "toTeam": "DSL NYY Bombers"
-      },
-      {
-        "date": "2026-05-27",
-        "player": "Oscar Vasquez",
-        "type": "Assigned",
-        "fromTeam": "DSL NYY Yankees",
-        "toTeam": "DSL NYY Bombers"
-      },
-      {
-        "date": "2026-05-27",
-        "player": "Juan Torres",
-        "type": "Assigned",
-        "fromTeam": "DSL NYY Bombers",
-        "toTeam": "DSL NYY Yankees"
-      },
-      {
-        "date": "2026-05-27",
         "player": "Sebastian Castillo",
         "type": "Assigned",
         "fromTeam": "DSL NYY Yankees",
@@ -391,10 +370,10 @@
       },
       {
         "date": "2026-05-27",
-        "player": "Adrian Feliz",
+        "player": "Yunior Jerez",
         "type": "Assigned",
-        "fromTeam": "DSL NYY Yankees",
-        "toTeam": "DSL NYY Bombers"
+        "fromTeam": "DSL NYY Bombers",
+        "toTeam": "DSL NYY Yankees"
       },
       {
         "date": "2026-05-27",
@@ -412,6 +391,13 @@
       },
       {
         "date": "2026-05-27",
+        "player": "Adrian Feliz",
+        "type": "Assigned",
+        "fromTeam": "DSL NYY Yankees",
+        "toTeam": "DSL NYY Bombers"
+      },
+      {
+        "date": "2026-05-27",
         "player": "Mani Cedeno",
         "type": "Assigned",
         "fromTeam": "DSL NYY Yankees",
@@ -419,7 +405,14 @@
       },
       {
         "date": "2026-05-27",
-        "player": "Yunior Jerez",
+        "player": "Carlos Bello",
+        "type": "Assigned",
+        "fromTeam": "DSL NYY Yankees",
+        "toTeam": "DSL NYY Bombers"
+      },
+      {
+        "date": "2026-05-27",
+        "player": "Juan Torres",
         "type": "Assigned",
         "fromTeam": "DSL NYY Bombers",
         "toTeam": "DSL NYY Yankees"
@@ -434,6 +427,13 @@
       {
         "date": "2026-05-27",
         "player": "Alfiery Matos",
+        "type": "Assigned",
+        "fromTeam": "DSL NYY Yankees",
+        "toTeam": "DSL NYY Bombers"
+      },
+      {
+        "date": "2026-05-27",
+        "player": "Oscar Vasquez",
         "type": "Assigned",
         "fromTeam": "DSL NYY Yankees",
         "toTeam": "DSL NYY Bombers"
@@ -468,14 +468,14 @@
       },
       {
         "date": "2026-03-22",
-        "player": "Jose Castro",
+        "player": "Alexander Almonte",
         "type": "Assigned",
         "fromTeam": "DSL NYY Bombers",
         "toTeam": "FCL Yankees"
       },
       {
         "date": "2026-03-22",
-        "player": "Alexander Almonte",
+        "player": "Jose Castro",
         "type": "Assigned",
         "fromTeam": "DSL NYY Bombers",
         "toTeam": "FCL Yankees"
@@ -489,14 +489,14 @@
       },
       {
         "date": "2026-02-02",
-        "player": "Wilfrido Bido",
+        "player": "Remy Veldhuisen",
         "type": "Released",
         "fromTeam": "",
         "toTeam": "DSL NYY Bombers"
       },
       {
         "date": "2026-02-02",
-        "player": "Remy Veldhuisen",
+        "player": "Wilfrido Bido",
         "type": "Released",
         "fromTeam": "",
         "toTeam": "DSL NYY Bombers"
@@ -510,13 +510,6 @@
       },
       {
         "date": "2026-02-02",
-        "player": "Carlos Villarroel",
-        "type": "Assigned",
-        "fromTeam": "DSL NYY Bombers",
-        "toTeam": "FCL Yankees"
-      },
-      {
-        "date": "2026-02-02",
         "player": "Carlos Rondon",
         "type": "Assigned",
         "fromTeam": "DSL NYY Bombers",
@@ -525,6 +518,13 @@
       {
         "date": "2026-02-02",
         "player": "Leni Done",
+        "type": "Assigned",
+        "fromTeam": "DSL NYY Bombers",
+        "toTeam": "FCL Yankees"
+      },
+      {
+        "date": "2026-02-02",
+        "player": "Carlos Villarroel",
         "type": "Assigned",
         "fromTeam": "DSL NYY Bombers",
         "toTeam": "FCL Yankees"
