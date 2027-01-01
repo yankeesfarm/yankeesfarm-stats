@@ -1,7 +1,7 @@
 {
   "org": "NYY",
   "season": 2026,
-  "updated_at": "2026-12-31T17:14:18.911849+00:00",
+  "updated_at": "2027-01-01T17:27:32.457868+00:00",
   "teams": {
     "DSL Bombers": [
       {
@@ -7067,7 +7067,7 @@
       },
       {
         "date": "2026-11-02",
-        "player": "Duke Ellis",
+        "player": "Adam Kloffenstein",
         "type": "Declared Free Agency",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -7081,21 +7081,7 @@
       },
       {
         "date": "2026-11-02",
-        "player": "Garrett Martin",
-        "type": "Status Change",
-        "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-11-02",
-        "player": "Kenedy Corona",
-        "type": "Declared Free Agency",
-        "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-11-02",
-        "player": "Jarred Kelenic",
+        "player": "Duke Ellis",
         "type": "Declared Free Agency",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -7109,7 +7095,21 @@
       },
       {
         "date": "2026-11-02",
-        "player": "Eli Morgan",
+        "player": "Yanquiel Fern\u00e1ndez",
+        "type": "Declared Free Agency",
+        "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-11-02",
+        "player": "Kenedy Corona",
+        "type": "Declared Free Agency",
+        "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-11-02",
+        "player": "Jarred Kelenic",
         "type": "Declared Free Agency",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -7137,7 +7137,14 @@
       },
       {
         "date": "2026-11-02",
-        "player": "Adam Kloffenstein",
+        "player": "Garrett Martin",
+        "type": "Status Change",
+        "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-11-02",
+        "player": "Eli Morgan",
         "type": "Declared Free Agency",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -7158,15 +7165,15 @@
       },
       {
         "date": "2026-11-02",
-        "player": "Yanquiel Fern\u00e1ndez",
-        "type": "Declared Free Agency",
-        "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-11-02",
         "player": "Marco Luciano",
         "type": "Selected",
+        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
+        "toTeam": "New York Yankees"
+      },
+      {
+        "date": "2026-09-28",
+        "player": "Max Schuemann",
+        "type": "Recalled",
         "fromTeam": "Scranton/Wilkes-Barre Highlanders",
         "toTeam": "New York Yankees"
       },
@@ -7193,15 +7200,15 @@
       },
       {
         "date": "2026-09-28",
-        "player": "Max Schuemann",
+        "player": "Jasson Dom\u00ednguez",
         "type": "Recalled",
         "fromTeam": "Scranton/Wilkes-Barre Highlanders",
         "toTeam": "New York Yankees"
       },
       {
-        "date": "2026-09-28",
-        "player": "Jasson Dom\u00ednguez",
-        "type": "Recalled",
+        "date": "2026-09-25",
+        "player": "Alexander Cornielle",
+        "type": "Selected",
         "fromTeam": "Scranton/Wilkes-Barre Highlanders",
         "toTeam": "New York Yankees"
       },
@@ -7220,22 +7227,15 @@
         "toTeam": "New York Yankees"
       },
       {
-        "date": "2026-09-25",
-        "player": "Alexander Cornielle",
-        "type": "Selected",
-        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
-        "toTeam": "New York Yankees"
-      },
-      {
         "date": "2026-09-24",
-        "player": "Danny Watson",
+        "player": "Carson Coleman",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-09-24",
-        "player": "Carson Coleman",
+        "player": "Danny Watson",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -7277,14 +7277,14 @@
       },
       {
         "date": "2026-09-17",
-        "player": "Danny Watson",
+        "player": "Edinson Duran",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-09-17",
-        "player": "Edinson Duran",
+        "player": "Danny Watson",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -7298,7 +7298,7 @@
       },
       {
         "date": "2026-09-16",
-        "player": "Carson Coleman",
+        "player": "Carlos Lagrange",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -7312,7 +7312,7 @@
       },
       {
         "date": "2026-09-16",
-        "player": "Carlos Lagrange",
+        "player": "Carson Coleman",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -7333,14 +7333,14 @@
       },
       {
         "date": "2026-09-11",
-        "player": "Carson Coleman",
+        "player": "Edinson Duran",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-09-11",
-        "player": "Edinson Duran",
+        "player": "Carson Coleman",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -7396,15 +7396,15 @@
       },
       {
         "date": "2026-09-01",
-        "player": "Justin Topa",
-        "type": "Assigned",
+        "player": "Carson Coleman",
+        "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-09-01",
-        "player": "Carson Coleman",
-        "type": "Status Change",
+        "player": "Justin Topa",
+        "type": "Assigned",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
@@ -7459,14 +7459,14 @@
       },
       {
         "date": "2026-08-27",
-        "player": "Harrison Cohen",
+        "player": "Trent Sellers",
         "type": "Assigned",
         "fromTeam": "Scranton/Wilkes-Barre Highlanders",
         "toTeam": "Somerset Patriots"
       },
       {
         "date": "2026-08-27",
-        "player": "Trent Sellers",
+        "player": "Harrison Cohen",
         "type": "Assigned",
         "fromTeam": "Scranton/Wilkes-Barre Highlanders",
         "toTeam": "Somerset Patriots"
@@ -7480,28 +7480,28 @@
       },
       {
         "date": "2026-08-26",
-        "player": "Bradley Hanner",
-        "type": "Optioned",
-        "fromTeam": "New York Yankees",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-08-26",
         "player": "Elmer Rodr\u00edguez",
         "type": "Recalled",
         "fromTeam": "Scranton/Wilkes-Barre Highlanders",
         "toTeam": "New York Yankees"
       },
       {
+        "date": "2026-08-26",
+        "player": "Bradley Hanner",
+        "type": "Optioned",
+        "fromTeam": "New York Yankees",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
         "date": "2026-08-25",
-        "player": "Edinson Duran",
+        "player": "Kyle Carr",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-08-25",
-        "player": "Kyle Carr",
+        "player": "Edinson Duran",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -7529,17 +7529,17 @@
       },
       {
         "date": "2026-08-23",
-        "player": "Brendan Beck",
-        "type": "Recalled",
-        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
-        "toTeam": "New York Yankees"
-      },
-      {
-        "date": "2026-08-23",
         "player": "Trent Sellers",
         "type": "Assigned",
         "fromTeam": "Somerset Patriots",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-08-23",
+        "player": "Brendan Beck",
+        "type": "Recalled",
+        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
+        "toTeam": "New York Yankees"
       },
       {
         "date": "2026-08-22",
@@ -7571,6 +7571,13 @@
       },
       {
         "date": "2026-08-20",
+        "player": "Brian Hendry",
+        "type": "Status Change",
+        "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-08-20",
         "player": "Will Brian",
         "type": "Status Change",
         "fromTeam": "",
@@ -7586,13 +7593,6 @@
       {
         "date": "2026-08-20",
         "player": "Edinson Duran",
-        "type": "Status Change",
-        "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-08-20",
-        "player": "Brian Hendry",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -7627,15 +7627,15 @@
       },
       {
         "date": "2026-08-14",
-        "player": "Justin Topa",
-        "type": "Assigned",
+        "player": "Angel Chivilli",
+        "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-08-14",
-        "player": "Angel Chivilli",
-        "type": "Status Change",
+        "player": "Justin Topa",
+        "type": "Assigned",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
@@ -7648,14 +7648,14 @@
       },
       {
         "date": "2026-08-13",
-        "player": "Travis MacGregor",
+        "player": "Danny Watson",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-08-13",
-        "player": "Danny Watson",
+        "player": "Travis MacGregor",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -7666,13 +7666,6 @@
         "type": "Assigned",
         "fromTeam": "Scranton/Wilkes-Barre Highlanders",
         "toTeam": "Hudson Valley Renegades"
-      },
-      {
-        "date": "2026-08-11",
-        "player": "Hayden Merda",
-        "type": "Assigned",
-        "fromTeam": "Somerset Patriots",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-08-11",
@@ -7696,6 +7689,13 @@
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
+        "date": "2026-08-11",
+        "player": "Hayden Merda",
+        "type": "Assigned",
+        "fromTeam": "Somerset Patriots",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
         "date": "2026-08-10",
         "player": "Rafael Montero",
         "type": "Released",
@@ -7704,23 +7704,23 @@
       },
       {
         "date": "2026-08-08",
+        "player": "Carlos Rod\u00f3n",
+        "type": "Assigned",
+        "fromTeam": "New York Yankees",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-08-08",
+        "player": "Carlos Rod\u00f3n",
+        "type": "Assigned",
+        "fromTeam": "New York Yankees",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-08-08",
         "player": "Danny Watson",
         "type": "Status Change",
         "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-08-08",
-        "player": "Carlos Rod\u00f3n",
-        "type": "Assigned",
-        "fromTeam": "New York Yankees",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-08-08",
-        "player": "Carlos Rod\u00f3n",
-        "type": "Assigned",
-        "fromTeam": "New York Yankees",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
@@ -7746,20 +7746,6 @@
       },
       {
         "date": "2026-08-04",
-        "player": "Jasson Dom\u00ednguez",
-        "type": "Optioned",
-        "fromTeam": "New York Yankees",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-08-04",
-        "player": "Anthony Volpe",
-        "type": "Optioned",
-        "fromTeam": "New York Yankees",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-08-04",
         "player": "George Lombard Jr.",
         "type": "Selected",
         "fromTeam": "Scranton/Wilkes-Barre Highlanders",
@@ -7775,6 +7761,20 @@
       {
         "date": "2026-08-04",
         "player": "Angel Chivilli",
+        "type": "Optioned",
+        "fromTeam": "New York Yankees",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-08-04",
+        "player": "Jasson Dom\u00ednguez",
+        "type": "Optioned",
+        "fromTeam": "New York Yankees",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-08-04",
+        "player": "Anthony Volpe",
         "type": "Optioned",
         "fromTeam": "New York Yankees",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -7816,31 +7816,17 @@
       },
       {
         "date": "2026-07-31",
-        "player": "Brian Hendry",
-        "type": "Status Change",
-        "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-07-31",
         "player": "Alexander Cornielle",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
-        "date": "2026-07-28",
-        "player": "Edinson Duran",
+        "date": "2026-07-31",
+        "player": "Brian Hendry",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-07-28",
-        "player": "Travis MacGregor",
-        "type": "Assigned",
-        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
-        "toTeam": "Tampa Tarpons"
       },
       {
         "date": "2026-07-28",
@@ -7858,10 +7844,24 @@
       },
       {
         "date": "2026-07-28",
+        "player": "Edinson Duran",
+        "type": "Status Change",
+        "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-07-28",
         "player": "Cole Gabrielson",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-07-28",
+        "player": "Travis MacGregor",
+        "type": "Assigned",
+        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
+        "toTeam": "Tampa Tarpons"
       },
       {
         "date": "2026-07-28",
@@ -7886,13 +7886,6 @@
       },
       {
         "date": "2026-07-24",
-        "player": "Adam Kloffenstein",
-        "type": "Status Change",
-        "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-07-24",
         "player": "Brian Hendry",
         "type": "Status Change",
         "fromTeam": "",
@@ -7901,6 +7894,13 @@
       {
         "date": "2026-07-24",
         "player": "Garrett Martin",
+        "type": "Status Change",
+        "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-07-24",
+        "player": "Adam Kloffenstein",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -7928,13 +7928,6 @@
       },
       {
         "date": "2026-07-21",
-        "player": "Edinson Duran",
-        "type": "Status Change",
-        "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-07-21",
         "player": "Kyle Carr",
         "type": "Status Change",
         "fromTeam": "",
@@ -7943,6 +7936,13 @@
       {
         "date": "2026-07-21",
         "player": "Garrett Martin",
+        "type": "Status Change",
+        "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-07-21",
+        "player": "Edinson Duran",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -8013,16 +8013,16 @@
       {
         "date": "2026-07-18",
         "player": "Bradley Hanner",
-        "type": "Optioned",
-        "fromTeam": "New York Yankees",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+        "type": "Selected",
+        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
+        "toTeam": "New York Yankees"
       },
       {
         "date": "2026-07-18",
         "player": "Bradley Hanner",
-        "type": "Selected",
-        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
-        "toTeam": "New York Yankees"
+        "type": "Optioned",
+        "fromTeam": "New York Yankees",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-07-17",
@@ -8068,14 +8068,14 @@
       },
       {
         "date": "2026-07-09",
-        "player": "Dom Hamel",
+        "player": "Alexander Cornielle",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-07-09",
-        "player": "Alexander Cornielle",
+        "player": "Dom Hamel",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -8180,6 +8180,20 @@
       },
       {
         "date": "2026-07-02",
+        "player": "Rafael Montero",
+        "type": "Status Change",
+        "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-07-02",
+        "player": "Rafael Montero",
+        "type": "Status Change",
+        "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-07-02",
         "player": "Dom Hamel",
         "type": "Status Change",
         "fromTeam": "",
@@ -8187,21 +8201,7 @@
       },
       {
         "date": "2026-07-02",
-        "player": "Rafael Montero",
-        "type": "Status Change",
-        "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-07-02",
         "player": "Carlos Lagrange",
-        "type": "Status Change",
-        "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-07-02",
-        "player": "Rafael Montero",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -8327,13 +8327,6 @@
       },
       {
         "date": "2026-06-21",
-        "player": "Elmer Rodr\u00edguez",
-        "type": "Recalled",
-        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
-        "toTeam": "New York Yankees"
-      },
-      {
-        "date": "2026-06-21",
         "player": "J.C. Escarra",
         "type": "Optioned",
         "fromTeam": "New York Yankees",
@@ -8347,11 +8340,11 @@
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
-        "date": "2026-06-20",
-        "player": "Will Brian",
-        "type": "Assigned",
-        "fromTeam": "Somerset Patriots",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+        "date": "2026-06-21",
+        "player": "Elmer Rodr\u00edguez",
+        "type": "Recalled",
+        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
+        "toTeam": "New York Yankees"
       },
       {
         "date": "2026-06-20",
@@ -8361,16 +8354,23 @@
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
-        "date": "2026-06-18",
-        "player": "Peter Strzelecki",
-        "type": "Released",
-        "fromTeam": "",
+        "date": "2026-06-20",
+        "player": "Will Brian",
+        "type": "Assigned",
+        "fromTeam": "Somerset Patriots",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-06-18",
         "player": "George Lombard Jr.",
         "type": "Status Change",
+        "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-06-18",
+        "player": "Peter Strzelecki",
+        "type": "Released",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
@@ -8439,16 +8439,16 @@
       },
       {
         "date": "2026-06-11",
-        "player": "Angel Chivilli",
-        "type": "Optioned",
-        "fromTeam": "New York Yankees",
+        "player": "Will Brian",
+        "type": "Assigned",
+        "fromTeam": "Somerset Patriots",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-06-11",
-        "player": "Will Brian",
-        "type": "Assigned",
-        "fromTeam": "Somerset Patriots",
+        "player": "Angel Chivilli",
+        "type": "Optioned",
+        "fromTeam": "New York Yankees",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
@@ -8502,9 +8502,44 @@
       },
       {
         "date": "2026-06-05",
-        "player": "Eric Reyzelman",
+        "player": "Abrahan Gutierrez",
         "type": "Status Change",
         "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-06-05",
+        "player": "Marco Luciano",
+        "type": "Status Change",
+        "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-06-05",
+        "player": "Marco Luciano",
+        "type": "Status Change",
+        "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-06-05",
+        "player": "Marco Luciano",
+        "type": "Status Change",
+        "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-06-05",
+        "player": "Jasson Dom\u00ednguez",
+        "type": "Assigned",
+        "fromTeam": "New York Yankees",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-06-05",
+        "player": "Jasson Dom\u00ednguez",
+        "type": "Assigned",
+        "fromTeam": "New York Yankees",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
@@ -8516,44 +8551,16 @@
       },
       {
         "date": "2026-06-05",
-        "player": "Abrahan Gutierrez",
+        "player": "Eric Reyzelman",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-06-05",
-        "player": "Jasson Dom\u00ednguez",
-        "type": "Assigned",
+        "player": "J.C. Escarra",
+        "type": "Optioned",
         "fromTeam": "New York Yankees",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-06-05",
-        "player": "Marco Luciano",
-        "type": "Status Change",
-        "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-06-05",
-        "player": "Jasson Dom\u00ednguez",
-        "type": "Assigned",
-        "fromTeam": "New York Yankees",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-06-05",
-        "player": "Marco Luciano",
-        "type": "Status Change",
-        "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-06-05",
-        "player": "Marco Luciano",
-        "type": "Status Change",
-        "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
@@ -8569,13 +8576,6 @@
         "type": "Recalled",
         "fromTeam": "Scranton/Wilkes-Barre Highlanders",
         "toTeam": "New York Yankees"
-      },
-      {
-        "date": "2026-06-05",
-        "player": "J.C. Escarra",
-        "type": "Optioned",
-        "fromTeam": "New York Yankees",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-06-04",
@@ -8628,22 +8628,22 @@
       },
       {
         "date": "2026-05-23",
+        "player": "Tyler Hardman",
+        "type": "Status Change",
+        "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-05-23",
+        "player": "Tyler Hardman",
+        "type": "Status Change",
+        "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-05-23",
         "player": "Peter Strzelecki",
         "type": "Assigned",
-        "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-05-23",
-        "player": "Tyler Hardman",
-        "type": "Status Change",
-        "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-05-23",
-        "player": "Tyler Hardman",
-        "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
@@ -8761,17 +8761,10 @@
       },
       {
         "date": "2026-05-08",
-        "player": "Brendan Beck",
-        "type": "Optioned",
-        "fromTeam": "New York Yankees",
+        "player": "Marco Luciano",
+        "type": "Assigned",
+        "fromTeam": "Somerset Patriots",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-05-08",
-        "player": "Spencer Jones",
-        "type": "Recalled",
-        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
-        "toTeam": "New York Yankees"
       },
       {
         "date": "2026-05-08",
@@ -8782,9 +8775,16 @@
       },
       {
         "date": "2026-05-08",
-        "player": "Marco Luciano",
-        "type": "Assigned",
-        "fromTeam": "Somerset Patriots",
+        "player": "Spencer Jones",
+        "type": "Recalled",
+        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
+        "toTeam": "New York Yankees"
+      },
+      {
+        "date": "2026-05-08",
+        "player": "Brendan Beck",
+        "type": "Optioned",
+        "fromTeam": "New York Yankees",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
@@ -8817,17 +8817,17 @@
       },
       {
         "date": "2026-05-06",
-        "player": "Yerry De los Santos",
-        "type": "Recalled",
-        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
-        "toTeam": "New York Yankees"
-      },
-      {
-        "date": "2026-05-06",
         "player": "Elmer Rodr\u00edguez",
         "type": "Optioned",
         "fromTeam": "New York Yankees",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-05-06",
+        "player": "Yerry De los Santos",
+        "type": "Recalled",
+        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
+        "toTeam": "New York Yankees"
       },
       {
         "date": "2026-05-05",
@@ -8845,17 +8845,17 @@
       },
       {
         "date": "2026-05-04",
-        "player": "Duncan Pastore",
-        "type": "Assigned",
-        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
-        "toTeam": "Somerset Patriots"
-      },
-      {
-        "date": "2026-05-04",
         "player": "Kenedy Corona",
         "type": "Assigned",
         "fromTeam": "Somerset Patriots",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-05-04",
+        "player": "Duncan Pastore",
+        "type": "Assigned",
+        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
+        "toTeam": "Somerset Patriots"
       },
       {
         "date": "2026-05-04",
@@ -8894,17 +8894,17 @@
       },
       {
         "date": "2026-04-28",
-        "player": "Duncan Pastore",
-        "type": "Assigned",
-        "fromTeam": "Hudson Valley Renegades",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-04-28",
         "player": "Max Schuemann",
         "type": "Recalled",
         "fromTeam": "Scranton/Wilkes-Barre Highlanders",
         "toTeam": "New York Yankees"
+      },
+      {
+        "date": "2026-04-28",
+        "player": "Duncan Pastore",
+        "type": "Assigned",
+        "fromTeam": "Hudson Valley Renegades",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-04-27",
@@ -8915,17 +8915,17 @@
       },
       {
         "date": "2026-04-27",
-        "player": "Jasson Dom\u00ednguez",
-        "type": "Recalled",
-        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
-        "toTeam": "New York Yankees"
-      },
-      {
-        "date": "2026-04-27",
         "player": "Luis Gil",
         "type": "Optioned",
         "fromTeam": "New York Yankees",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-04-27",
+        "player": "Jasson Dom\u00ednguez",
+        "type": "Recalled",
+        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
+        "toTeam": "New York Yankees"
       },
       {
         "date": "2026-04-24",
@@ -8971,17 +8971,17 @@
       },
       {
         "date": "2026-04-15",
-        "player": "Bailey Dees",
-        "type": "Assigned",
-        "fromTeam": "Somerset Patriots",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-04-15",
         "player": "Angel Chivilli",
         "type": "Recalled",
         "fromTeam": "Scranton/Wilkes-Barre Highlanders",
         "toTeam": "New York Yankees"
+      },
+      {
+        "date": "2026-04-15",
+        "player": "Bailey Dees",
+        "type": "Assigned",
+        "fromTeam": "Somerset Patriots",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-04-15",
@@ -9027,14 +9027,14 @@
       },
       {
         "date": "2026-04-02",
-        "player": "Elmer Rodr\u00edguez",
+        "player": "Edinson Duran",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-04-02",
-        "player": "Edinson Duran",
+        "player": "Elmer Rodr\u00edguez",
         "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -9051,6 +9051,27 @@
         "player": "Adam Kloffenstein",
         "type": "Assigned",
         "fromTeam": "Somerset Patriots",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-03-27",
+        "player": "Luis Garcia",
+        "type": "Status Change",
+        "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-03-27",
+        "player": "Luis Garcia",
+        "type": "Status Change",
+        "fromTeam": "",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-03-27",
+        "player": "Luis Garcia",
+        "type": "Status Change",
+        "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
@@ -9076,24 +9097,10 @@
       },
       {
         "date": "2026-03-27",
-        "player": "Luis Garcia",
-        "type": "Status Change",
-        "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-03-27",
-        "player": "Luis Garcia",
-        "type": "Status Change",
-        "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-03-27",
-        "player": "Luis Garcia",
-        "type": "Status Change",
-        "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+        "player": "Seth Brown",
+        "type": "Assigned",
+        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
+        "toTeam": "Somerset Patriots"
       },
       {
         "date": "2026-03-27",
@@ -9103,13 +9110,6 @@
         "toTeam": "Somerset Patriots"
       },
       {
-        "date": "2026-03-27",
-        "player": "Seth Brown",
-        "type": "Assigned",
-        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
-        "toTeam": "Somerset Patriots"
-      },
-      {
         "date": "2026-03-26",
         "player": "Carson Coleman",
         "type": "Status Change",
@@ -9128,27 +9128,6 @@
         "player": "Carson Coleman",
         "type": "Status Change",
         "fromTeam": "",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-03-26",
-        "player": "Zach Messinger",
-        "type": "Assigned",
-        "fromTeam": "Somerset Patriots",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-03-26",
-        "player": "Carlos Lagrange",
-        "type": "Assigned",
-        "fromTeam": "Somerset Patriots",
-        "toTeam": "Scranton/Wilkes-Barre Highlanders"
-      },
-      {
-        "date": "2026-03-26",
-        "player": "Danny Watson",
-        "type": "Assigned",
-        "fromTeam": "Somerset Patriots",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
@@ -9166,10 +9145,24 @@
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
-        "date": "2026-03-25",
-        "player": "Luis Gil",
-        "type": "Optioned",
-        "fromTeam": "New York Yankees",
+        "date": "2026-03-26",
+        "player": "Danny Watson",
+        "type": "Assigned",
+        "fromTeam": "Somerset Patriots",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-03-26",
+        "player": "Carlos Lagrange",
+        "type": "Assigned",
+        "fromTeam": "Somerset Patriots",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
+      },
+      {
+        "date": "2026-03-26",
+        "player": "Zach Messinger",
+        "type": "Assigned",
+        "fromTeam": "Somerset Patriots",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
@@ -9180,29 +9173,15 @@
         "toTeam": "New York Yankees"
       },
       {
-        "date": "2026-03-23",
-        "player": "Kenedy Corona",
-        "type": "Assigned",
-        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
-        "toTeam": "Somerset Patriots"
+        "date": "2026-03-25",
+        "player": "Luis Gil",
+        "type": "Optioned",
+        "fromTeam": "New York Yankees",
+        "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-03-23",
-        "player": "Michael Arias",
-        "type": "Assigned",
-        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
-        "toTeam": "Somerset Patriots"
-      },
-      {
-        "date": "2026-03-23",
-        "player": "Bailey Dees",
-        "type": "Assigned",
-        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
-        "toTeam": "Somerset Patriots"
-      },
-      {
-        "date": "2026-03-23",
-        "player": "Abrahan Gutierrez",
+        "player": "Eric Reyzelman",
         "type": "Assigned",
         "fromTeam": "Scranton/Wilkes-Barre Highlanders",
         "toTeam": "Somerset Patriots"
@@ -9216,7 +9195,14 @@
       },
       {
         "date": "2026-03-23",
-        "player": "Eric Reyzelman",
+        "player": "Michael Arias",
+        "type": "Assigned",
+        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
+        "toTeam": "Somerset Patriots"
+      },
+      {
+        "date": "2026-03-23",
+        "player": "Abrahan Gutierrez",
         "type": "Assigned",
         "fromTeam": "Scranton/Wilkes-Barre Highlanders",
         "toTeam": "Somerset Patriots"
@@ -9227,6 +9213,20 @@
         "type": "Assigned",
         "fromTeam": "Scranton/Wilkes-Barre Highlanders",
         "toTeam": "Hudson Valley Renegades"
+      },
+      {
+        "date": "2026-03-23",
+        "player": "Kenedy Corona",
+        "type": "Assigned",
+        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
+        "toTeam": "Somerset Patriots"
+      },
+      {
+        "date": "2026-03-23",
+        "player": "Bailey Dees",
+        "type": "Assigned",
+        "fromTeam": "Scranton/Wilkes-Barre Highlanders",
+        "toTeam": "Somerset Patriots"
       },
       {
         "date": "2026-03-22",
@@ -9251,14 +9251,14 @@
       },
       {
         "date": "2026-03-21",
-        "player": "Oswaldo Cabrera",
+        "player": "Max Schuemann",
         "type": "Optioned",
         "fromTeam": "New York Yankees",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-03-21",
-        "player": "Max Schuemann",
+        "player": "Oswaldo Cabrera",
         "type": "Optioned",
         "fromTeam": "New York Yankees",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -9279,14 +9279,14 @@
       },
       {
         "date": "2026-03-20",
-        "player": "Kervin Castro",
+        "player": "Yerry De los Santos",
         "type": "Optioned",
         "fromTeam": "New York Yankees",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-03-20",
-        "player": "Yerry De los Santos",
+        "player": "Kervin Castro",
         "type": "Optioned",
         "fromTeam": "New York Yankees",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -9321,14 +9321,14 @@
       },
       {
         "date": "2026-03-09",
-        "player": "Spencer Jones",
+        "player": "Elmer Rodr\u00edguez",
         "type": "Optioned",
         "fromTeam": "New York Yankees",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-03-09",
-        "player": "Elmer Rodr\u00edguez",
+        "player": "Spencer Jones",
         "type": "Optioned",
         "fromTeam": "New York Yankees",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -9384,14 +9384,14 @@
       },
       {
         "date": "2026-02-09",
-        "player": "Braden Shewmake",
+        "player": "Dom Hamel",
         "type": "Outrighted",
         "fromTeam": "New York Yankees",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-02-09",
-        "player": "Dom Hamel",
+        "player": "Braden Shewmake",
         "type": "Outrighted",
         "fromTeam": "New York Yankees",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
@@ -9413,14 +9413,14 @@
       {
         "date": "2026-01-17",
         "player": "Dylan Coleman",
-        "type": "Status Change",
+        "type": "Assigned",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
       {
         "date": "2026-01-17",
         "player": "Dylan Coleman",
-        "type": "Assigned",
+        "type": "Status Change",
         "fromTeam": "",
         "toTeam": "Scranton/Wilkes-Barre Highlanders"
       },
